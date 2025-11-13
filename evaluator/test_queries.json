@@ -1,0 +1,53 @@
+[
+  {
+    "query": "What is machine learning?",
+    "ground_truth": "Machine learning is a subset of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed.",
+    "expected_contexts": ["machine learning", "artificial intelligence", "learning from data"]
+  },
+  {
+    "query": "How does natural language processing work?",
+    "ground_truth": "Natural language processing (NLP) uses computational techniques to analyze and understand human language, involving tasks like tokenization, parsing, and semantic analysis.",
+    "expected_contexts": ["natural language processing", "NLP", "text analysis", "language understanding"]
+  },
+  {
+    "query": "What are the benefits of using vector databases?",
+    "ground_truth": "Vector databases enable efficient similarity search, support semantic search capabilities, and are optimized for handling high-dimensional embeddings used in AI applications.",
+    "expected_contexts": ["vector database", "similarity search", "embeddings", "semantic search"]
+  },
+  {
+    "query": "Explain the concept of retrieval augmented generation.",
+    "ground_truth": "Retrieval Augmented Generation (RAG) combines information retrieval with text generation, allowing language models to access external knowledge and generate more accurate, grounded responses.",
+    "expected_contexts": ["RAG", "retrieval", "generation", "language models", "external knowledge"]
+  },
+  {
+    "query": "What is the difference between supervised and unsupervised learning?",
+    "ground_truth": "Supervised learning uses labeled data to train models, while unsupervised learning finds patterns in unlabeled data without predefined outcomes.",
+    "expected_contexts": ["supervised learning", "unsupervised learning", "labeled data", "training"]
+  },
+  {
+    "query": "How do neural networks process information?",
+    "ground_truth": "Neural networks process information through interconnected layers of nodes that apply weighted transformations and activation functions to input data.",
+    "expected_contexts": ["neural networks", "layers", "nodes", "activation functions", "weights"]
+  },
+  {
+    "query": "What are embeddings in machine learning?",
+    "ground_truth": "Embeddings are dense vector representations of data (text, images, etc.) that capture semantic meaning in a continuous space.",
+    "expected_contexts": ["embeddings", "vector representation", "semantic meaning", "continuous space"]
+  },
+  {
+    "query": "What is the purpose of attention mechanisms in transformers?",
+    "ground_truth": "Attention mechanisms allow transformers to focus on relevant parts of input sequences, enabling better context understanding and long-range dependencies.",
+    "expected_contexts": ["attention mechanism", "transformers", "context", "dependencies"]
+  },
+  {
+    "query": "How does fine-tuning improve model performance?",
+    "ground_truth": "Fine-tuning adapts pre-trained models to specific tasks by training on domain-specific data, improving performance without training from scratch.",
+    "expected_contexts": ["fine-tuning", "pre-trained models", "domain-specific", "training"]
+  },
+  {
+    "query": "What is the role of temperature in language model generation?",
+    "ground_truth": "Temperature controls randomness in language model output: lower values make outputs more deterministic, while higher values increase creativity and diversity.",
+    "expected_contexts": ["temperature", "language model", "randomness", "generation", "sampling"]
+  }
+]
+

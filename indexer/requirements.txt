@@ -1,0 +1,15 @@
+# Document Indexer Dependencies
+docling==2.9.0
+llama-index==0.11.20
+llama-index-core==0.11.20
+llama-index-embeddings-huggingface==0.3.1
+llama-index-vector-stores-postgres==0.2.5
+sentence-transformers==3.3.1
+psycopg2-binary==2.9.9
+python-dotenv==1.0.0
+sqlalchemy==2.0.36
+pgvector==0.3.6
+tqdm==4.67.1
+torch==2.5.1
+transformers==4.46.3
+
